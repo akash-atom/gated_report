@@ -1,0 +1,23 @@
+{
+  "name": "@aw-webflow/gated_report",
+  "version": "1.0.0",
+  "description": "",
+  
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel script.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akash-atom/gated_report.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/akash-atom/gated_report/issues"
+  },
+  "homepage": "https://github.com/akash-atom/gated_report#readme",
+  "dependencies": {
+    "parcel": "^2.16.1"
+  }
+}
